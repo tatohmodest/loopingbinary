@@ -6,16 +6,22 @@ import Link from "next/link";
 const LOOP =
   "M600,250 C760,60 1060,70 1060,250 C1060,430 760,440 600,250 C440,60 140,70 140,250 C140,430 440,440 600,250 Z";
 
-const RIDERS = [
-  { label: "LBM", color: "#ff5a1f", hot: true },
-  { label: "LBPay", color: "#00b369" },
-  { label: "Intellex", color: "#00c853" },
-  { label: "Zela", color: "#f00457" },
-  { label: "Junior Dev", color: "#7cf5b0" },
-  { label: "Tech Shop", color: "#6fd3ff" },
-  { label: "LB Vote", color: "#ffd166" },
-  { label: "LB Auth", color: "#b8c7ff" },
+// App icons come from each product's own repo / live site. Products without
+// their own icon yet (Tech Shop, LB Vote, LB Auth) wear the Looping Binary mark.
+const LB_MARK = "/lblogo/infinity.png";
+
+const RIDERS: { label: string; logo: string; hot?: boolean; mark?: boolean; bg?: string }[] = [
+  { label: "LBM", logo: "/logos/lbm.png", hot: true, bg: "#ffffff" },
+  { label: "LBPay", logo: "/logos/lbpay.png" },
+  { label: "Intellex", logo: "/logos/intellex.png" },
+  { label: "Zela", logo: "/logos/zela.png" },
+  { label: "Junior Dev", logo: "/logos/junior-dev.png" },
+  { label: "Tech Shop", logo: LB_MARK, mark: true },
+  { label: "LB Vote", logo: LB_MARK, mark: true },
+  { label: "LB Auth", logo: LB_MARK, mark: true },
 ];
+
+const ICON = 32;
 
 const DUR = 36;
 
@@ -76,7 +82,9 @@ export default function Hero() {
           <path d={LOOP} className="hx-flowline" />
           <path d={LOOP} className="hx-flowline hx-flowline--b" />
           {RIDERS.map((r, i) => {
-            const w = r.label.length * 10.5 + 38;
+            const w = r.label.length * 11 + 64;
+            const ix = -w / 2 + 6;
+            const clip = `hx-clip-${i}`;
             return (
               <g key={r.label} className={`hx-rider${r.hot ? " is-hot" : ""}`}>
                 <animateMotion
@@ -87,9 +95,28 @@ export default function Hero() {
                   <mpath href="#hx-path" />
                 </animateMotion>
                 <g className="hx-rider-in">
-                  <rect x={-w / 2} y={-19} width={w} height={38} rx={19} />
-                  <circle cx={-w / 2 + 18} cy={0} r={5} fill={r.color} />
-                  <text x={-w / 2 + 31} y={6}>{r.label}</text>
+                  <rect x={-w / 2} y={-22} width={w} height={44} rx={22} />
+                  <clipPath id={clip}>
+                    <rect x={ix} y={-ICON / 2} width={ICON} height={ICON} rx={ICON / 2} />
+                  </clipPath>
+                  <g clipPath={`url(#${clip})`}>
+                    <rect
+                      x={ix}
+                      y={-ICON / 2}
+                      width={ICON}
+                      height={ICON}
+                      fill={r.bg ?? (r.mark ? "#f5f5f7" : "#0b0f0d")}
+                    />
+                    <image
+                      href={r.logo}
+                      x={r.mark ? ix + 3 : ix}
+                      y={r.mark ? -ICON / 2 + 3 : -ICON / 2}
+                      width={r.mark ? ICON - 6 : ICON}
+                      height={r.mark ? ICON - 6 : ICON}
+                      preserveAspectRatio={r.mark ? "xMidYMid meet" : "xMidYMid slice"}
+                    />
+                  </g>
+                  <text x={ix + ICON + 10} y={6}>{r.label}</text>
                 </g>
               </g>
             );
