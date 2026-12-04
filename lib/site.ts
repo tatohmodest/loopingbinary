@@ -62,7 +62,7 @@ export const PILLARS = [
       "Zela",
       "Tech Shop",
       "Junior Dev",
-      "Auth, App, LB Vote, and LBPay",
+      "LBM, LBPay, Auth, App, and LB Vote",
     ],
   },
 ] as const;
@@ -121,7 +121,7 @@ export const LOOP_STEPS = [
 ] as const;
 
 export const PROGRAM_SLUGS = ["intellex", "internship", "junior-dev"] as const;
-export const PLATFORM_SLUGS = ["zela", "tech-shop", "lb-app", "auth", "lbvote", "lbpay"] as const;
+export const PLATFORM_SLUGS = ["lbm", "zela", "tech-shop", "lb-app", "auth", "lbvote", "lbpay"] as const;
 
 export const FOOTER = {
   company: [
@@ -138,12 +138,13 @@ export const FOOTER = {
     { href: "/solutions#operate", label: "Business solutions" },
   ],
   products: [
+    { href: "/work/lbm", label: "LBM" },
+    { href: "/work/lbpay", label: "LBPay" },
     { href: "/work/intellex", label: "Intellex" },
     { href: "/work/zela", label: "Zela" },
     { href: "/work/tech-shop", label: "Tech Shop" },
     { href: "/work/junior-dev", label: "Junior Dev" },
     { href: "/work/lbvote", label: "LB Vote" },
-    { href: "/work/lbpay", label: "LBPay" },
     { href: "/work/auth", label: "Auth" },
     { href: "/work/lb-app", label: "App / Control" },
   ],

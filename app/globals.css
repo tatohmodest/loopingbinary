@@ -1435,3 +1435,17 @@ ul[role="list"] { list-style: none; }
   .ch-media img, .orbit svg, .ch-stage { animation: none; }
   .pg-shot img, .pl-thumb img, .archive-row img, .btn, .top-cta { transition: none; }
 }
+
+/* nav "New" badge */
+.top-new {
+  display: inline-block;
+  margin-left: 0.4rem;
+  padding: 0.1rem 0.4rem;
+  border-radius: 999px;
+  background: #ff5a1f;
+  color: #fff;
+  font-size: 0.55rem;
+  letter-spacing: 0.06em;
+  vertical-align: 0.15em;
+}
+.top-links a:has(.top-new)::after { right: 2.4rem; }

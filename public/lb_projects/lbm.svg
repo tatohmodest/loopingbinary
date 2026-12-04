@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" font-family="Satoshi, Helvetica, Arial, sans-serif">
+  <defs>
+    <radialGradient id="g" cx="50%" cy="100%" r="70%">
+      <stop offset="0" stop-color="#ff5a1f" stop-opacity="0.55"/>
+      <stop offset="0.45" stop-color="#7a2a10" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#110d0b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="win" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1c1816"/>
+      <stop offset="1" stop-color="#141110"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="1000" fill="#110d0b"/>
+  <rect width="1600" height="1000" fill="url(#g)"/>
+  <g transform="translate(800 150)" text-anchor="middle">
+    <rect x="-142" y="-34" width="284" height="34" rx="17" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.12"/>
+    <rect x="-136" y="-29" width="48" height="24" rx="12" fill="#ff5a1f"/>
+    <text x="-112" y="-12" font-size="13" font-weight="700" fill="#fff">New</text>
+    <text x="30" y="-12" font-size="14" fill="#cfc6bf">Built in Douala</text>
+    <text y="80" font-size="84" font-weight="800" fill="#f3ede7" letter-spacing="-3">Your whole business.</text>
+    <text y="170" font-size="84" font-weight="800" fill="#ff5a1f" letter-spacing="-3">One instrument.</text>
+  </g>
+  <g transform="translate(260 430)">
+    <rect width="1080" height="640" rx="22" fill="url(#win)" stroke="#ffffff" stroke-opacity="0.1"/>
+    <rect width="200" height="640" rx="22" fill="#0e0b0a"/>
+    <text x="28" y="48" font-size="22" font-weight="800" fill="#ff5a1f">LBM</text>
+    <g font-size="15" fill="#a59a92">
+      <text x="28" y="100">Home</text>
+      <rect x="16" y="118" width="168" height="34" rx="9" fill="#ff5a1f" fill-opacity="0.16"/>
+      <text x="28" y="140" fill="#fff">Sell</text>
+      <text x="28" y="182">Stock</text>
+      <text x="28" y="222">Repairs</text>
+      <text x="28" y="262">Customers</text>
+      <text x="28" y="302">Payroll</text>
+      <text x="28" y="342">Reports</text>
+    </g>
+    <g font-size="15">
+      <g transform="translate(228 40)">
+        <rect width="236" height="130" rx="14" fill="#211c1a" stroke="#ff5a1f" stroke-width="2"/>
+        <text x="18" y="40" fill="#fff" font-weight="700">HP EliteBook 840 G5</text>
+        <text x="18" y="64" fill="#8d837c" font-size="13">i5 · 8GB · 256GB</text>
+        <text x="18" y="108" fill="#fff" font-weight="800" font-size="20">185 000</text>
+      </g>
+      <g transform="translate(480 40)">
+        <rect width="236" height="130" rx="14" fill="#211c1a"/>
+        <text x="18" y="40" fill="#fff" font-weight="700">MacBook Air M1</text>
+        <text x="18" y="64" fill="#8d837c" font-size="13">M1 · 8GB · 256GB</text>
+        <text x="18" y="108" fill="#fff" font-weight="800" font-size="20">450 000</text>
+      </g>
+      <g transform="translate(228 186)">
+        <rect width="236" height="130" rx="14" fill="#211c1a"/>
+        <text x="18" y="40" fill="#fff" font-weight="700">Dell Latitude 7490</text>
+        <text x="18" y="64" fill="#8d837c" font-size="13">i7 · 16GB · 512GB</text>
+        <text x="18" y="108" fill="#fff" font-weight="800" font-size="20">175 000</text>
+      </g>
+      <g transform="translate(480 186)">
+        <rect width="236" height="130" rx="14" fill="#211c1a"/>
+        <text x="18" y="40" fill="#fff" font-weight="700">SSD 512GB Kingston</text>
+        <text x="18" y="64" fill="#8d837c" font-size="13">NVMe</text>
+        <text x="18" y="108" fill="#fff" font-weight="800" font-size="20">32 000</text>
+      </g>
+    </g>
+    <g transform="translate(744 40)" font-size="15">
+      <rect width="308" height="560" rx="16" fill="#0e0b0a"/>
+      <text x="20" y="42" fill="#fff" font-weight="700">Cart</text>
+      <text x="20" y="84" fill="#cfc6bf">HP EliteBook 840 G5</text>
+      <text x="288" y="84" fill="#fff" text-anchor="end">185 000</text>
+      <text x="20" y="116" fill="#cfc6bf">Wireless Mouse</text>
+      <text x="288" y="116" fill="#fff" text-anchor="end">7 500</text>
+      <line x1="20" x2="288" y1="300" y2="300" stroke="#fff" stroke-opacity="0.08"/>
+      <circle cx="26" cy="332" r="5" fill="#9aa39d"/><text x="40" y="337" fill="#cfc6bf">Cash</text><text x="288" y="337" fill="#fff" text-anchor="end">100 000</text>
+      <circle cx="26" cy="366" r="5" fill="#ffcc00"/><text x="40" y="371" fill="#cfc6bf">MTN MoMo</text><text x="288" y="371" fill="#fff" text-anchor="end">50 000</text>
+      <circle cx="26" cy="400" r="5" fill="#3b82f6"/><text x="40" y="405" fill="#cfc6bf">On credit</text><text x="288" y="405" fill="#fff" text-anchor="end">42 500</text>
+      <rect x="20" y="470" width="268" height="56" rx="12" fill="#ff5a1f"/>
+      <text x="40" y="504" fill="#fff" font-weight="700">Charge</text>
+      <text x="268" y="504" fill="#fff" font-weight="800" text-anchor="end">192 500 FCFA</text>
+    </g>
+  </g>
+  <g transform="translate(150 640)">
+    <rect width="290" height="96" rx="18" fill="#141110" stroke="#ffffff" stroke-opacity="0.14"/>
+    <rect x="18" y="22" width="40" height="40" rx="10" fill="#ffcc00"/>
+    <text x="38" y="49" font-size="18" font-weight="800" fill="#141110" text-anchor="middle">M</text>
+    <text x="72" y="40" font-size="14" fill="#a59a92">MTN MoMo received</text>
+    <text x="72" y="72" font-size="26" font-weight="800" fill="#fff">+50 000 FCFA</text>
+  </g>
+</svg>

@@ -2,7 +2,7 @@ export const SITE_URL = "https://loopingbinary.com";
 export const SITE_NAME = "Looping Binary";
 
 export const SITE_DESCRIPTION =
-  "Looping Binary is a Douala, Cameroon technology company that builds software, mobile apps, and EdTech platforms, grows businesses, trains developers, and operates products like Intellex, Zela, Tech Shop, Junior Dev, and LBPay. Founded by Tatoh Modest Wilton. We Build. We Grow. We Train.";
+  "Looping Binary is a Douala, Cameroon technology company that builds software, mobile apps, and EdTech platforms, grows businesses, trains developers, and operates products like LBM, LBPay, Intellex, Zela, Tech Shop, and Junior Dev. Founded by Tatoh Modest Wilton. We Build. We Grow. We Train.";
 
 export const KEYWORDS: string[] = [
   "Looping Binary",
@@ -63,6 +63,9 @@ export const KEYWORDS: string[] = [
   "home textile Cameroon",
   "bedsheets Cameroon",
   "LBPay",
+  "LBM",
+  "LBM business management Cameroon",
+  "point of sale Cameroon",
   "LB Pay",
   "LBPay Cameroon",
   "Cameroon payments",

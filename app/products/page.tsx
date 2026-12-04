@@ -5,7 +5,7 @@ import { PRODUCT_WORK } from "@/lib/catalog";
 export const metadata: Metadata = {
   title: "Products",
   description:
-    "Technology built and operated by Looping Binary: Intellex, Zela, Tech Shop, Junior Dev, Auth, App, LB Vote, and LBPay.",
+    "Technology built and operated by Looping Binary: LBM, LBPay, Intellex, Zela, Tech Shop, Junior Dev, Auth, App, and LB Vote.",
   alternates: { canonical: "/products" },
 };
 

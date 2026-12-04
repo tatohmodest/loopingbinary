@@ -5,12 +5,14 @@ import Link from "next/link";
 import BrandMark from "@/components/BrandMark";
 
 const LINKS = [
+  { href: "/work/lbm", label: "LBM", isNew: true },
+  { href: "/work/lbpay", label: "LBPay" },
   { href: "/work", label: "Projects" },
   { href: "/products", label: "Products" },
   { href: "/solutions", label: "Solutions" },
   { href: "/training", label: "Training" },
   { href: "/about", label: "About" },
-] as const;
+] as { href: string; label: string; isNew?: boolean }[];
 
 export default function Nav() {
   const [open, setOpen] = useState(false);
@@ -46,6 +48,7 @@ export default function Nav() {
           {LINKS.map((item) => (
             <Link key={item.href} href={item.href} onClick={close}>
               {item.label}
+              {item.isNew && <span className="top-new">New</span>}
             </Link>
           ))}
         </nav>
